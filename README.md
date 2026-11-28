@@ -2,7 +2,7 @@
 
 An interactive 3D web portfolio built with Angular and Three.js that showcases my projects, technical skills, and practical experience within an explorable 3D train station scene.
 
-**Live Demo:** https://ezechiel197.github.io/Mein_3D-Portfolio/
+**Live Demo:**  https://ezechiel197.github.io/My-3D-Portfolio/
 
 ## About the Project & Profile
 
