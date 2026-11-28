@@ -35,7 +35,7 @@ export class ProjekteComponent implements OnInit, OnDestroy {
           tags: [ 'C']
         },
         {
-          name: 'Mein 3D-Portfolio',
+          name: 'My-3D-Portfolio',
           description: 'Dieses interaktive 3D-Portfolio stellt eine innovative Verschmelzung moderner Webtechnologien dar, bei der ein robustes Angular-Frontend mit der grafischen Leistungsfähigkeit von Three.js (WebGL) kombiniert wird. Anstelle eines klassischen Lebenslaufs bietet das Projekt eine dynamische, stilisiert generierte nächtliche Bahnhofsszene, die vollständig interaktiv erkundet werden kann. Zu den technischen Highlights gehören eine benutzerdefinierte Maussteuerung, ein dynamisches Laden von Inhalten beim Klick auf interaktive Schilder sowie eine innovative Angular-zu-Three.js-Schnittstelle, die Angular-Komponenten via html2canvas als Texturen auf 3D-Objekten rendert. Ergänzt durch Server-Side Rendering (SSR) für optimierte Ladezeiten und SEO sowie eine detailreiche Umgebung mit animierten Elementen und atmosphärischer Beleuchtung, demonstriert das Projekt tiefgehendes Know-how im Bereich der kreativen Frontendentwicklung und modernen Webarchitektur.',
           tags: [ 'JavaScript', 'HTML','Angular']
         },
@@ -121,7 +121,7 @@ export class ProjekteComponent implements OnInit, OnDestroy {
           tags: [ 'C']
         },
         {
-          name: 'Mein 3D-Portfolio',
+          name: 'My-3D-Portfolio',
           description: 'This interactive 3D portfolio represents an innovative fusion of modern web technologies, combining a robust Angular frontend with the graphical capabilities of Three.js (WebGL). Instead of a traditional resume, the project features a dynamic, procedurally generated night train station scene that allows for fully interactive exploration. Technical highlights include custom mouse controls, dynamic content loading via interactive signs, and an innovative Angular-to-Three.js bridge that renders Angular components onto 3D objects as textures using html2canvas. Supported by Server-Side Rendering (SSR) for optimized loading performance and SEO, as well as a highly detailed environment with animated elements and atmospheric lighting, this project demonstrates deep expertise in creative frontend development and modern web architecture.',
           tags: [ 'JavaScript', 'HTML','Angular']
         },
